@@ -25,6 +25,16 @@
     ]
   },
   {
+    "slug": "aspid-meta",
+    "repository": "VPDPersonal/Aspid.Meta",
+    "bannerOnly": true,
+    "staticBadges": ["status-badge-unity.svg", "status-badge-version.svg"],
+    "banner": {
+      "title": "Aspid.Meta",
+      "subtitle": "Compile-time aspects for Unity"
+    }
+  },
+  {
     "slug": "aspid-mvvm",
     "repository": "VPDPersonal/Aspid.MVVM",
     "installation": true,
